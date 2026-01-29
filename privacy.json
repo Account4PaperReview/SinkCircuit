@@ -1,0 +1,4 @@
+{
+    "default_data": "<your_download_dir>/fineweb-edu-10b/sample/10BT/000_00000.parquet",
+    "output_dir": "<your_dir>/SinkCircuit/output/"
+}
